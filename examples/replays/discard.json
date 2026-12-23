@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "program_version": "0.3.0",
+  "case": "discard",
+  "fixture": "training-v1",
+  "start": "2030-04-15T08:00:00Z",
+  "now": "2030-04-15T10:00:00Z",
+  "steps": [
+    {
+      "id": "R1",
+      "action": "review",
+      "check": "C01",
+      "coverage": {
+        "bulletin": true,
+        "calendar": false
+      },
+      "state": "partial",
+      "reason": "incomplete",
+      "codes": [
+        "C-17"
+      ],
+      "references": 2,
+      "pages": [
+        [
+          "bulletin",
+          1,
+          "complete"
+        ],
+        [
+          "calendar",
+          1,
+          "saved"
+        ],
+        [
+          "calendar",
+          2,
+          "blocked"
+        ]
+      ],
+      "observer": {
+        "calls": 0,
+        "received": 0,
+        "confirmed": 0
+      }
+    },
+    {
+      "id": "R2",
+      "action": "resume",
+      "check": "C01",
+      "coverage": {
+        "bulletin": true,
+        "calendar": true
+      },
+      "state": "complete",
+      "reason": "ready_to_draft",
+      "codes": [
+        "C-17",
+        "C-24"
+      ],
+      "references": 3,
+      "pages": [
+        [
+          "calendar",
+          2,
+          "complete"
+        ]
+      ],
+      "observer": {
+        "calls": 0,
+        "received": 0,
+        "confirmed": 0
+      }
+    },
+    {
+      "id": "D1",
+      "action": "draft",
+      "request": "D1",
+      "check": "C11",
+      "coverage": {
+        "bulletin": true,
+        "calendar": true
+      },
+      "state": "draft",
+      "reason": "draft_created",
+      "notice": {
+        "review_id": "R2",
+        "version": 1,
+        "recipient": "Training team",
+        "body": "C-24 closes today at 14:00 UTC.",
+        "delivery_id": null
+      },
+      "observer": {
+        "calls": 0,
+        "received": 0,
+        "confirmed": 0
+      }
+    },
+    {
+      "id": "X1",
+      "action": "discard",
+      "request": "X1",
+      "check": "C12",
+      "coverage": {
+        "bulletin": true,
+        "calendar": true
+      },
+      "state": "discarded",
+      "reason": "discarded",
+      "notice": {
+        "review_id": "R2",
+        "version": 1,
+        "recipient": "Training team",
+        "body": "C-24 closes today at 14:00 UTC.",
+        "delivery_id": null
+      },
+      "observer": {
+        "calls": 0,
+        "received": 0,
+        "confirmed": 0
+      }
+    }
+  ]
+}

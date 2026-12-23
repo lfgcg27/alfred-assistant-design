@@ -1,0 +1,40 @@
+{
+  "format_version": 1,
+  "program_version": "0.3.0",
+  "case": "empty",
+  "fixture": "empty-v1",
+  "start": "2030-04-15T08:00:00Z",
+  "now": "2030-04-15T10:00:00Z",
+  "steps": [
+    {
+      "id": "R1",
+      "action": "review",
+      "check": "C08",
+      "coverage": {
+        "bulletin": true,
+        "calendar": true
+      },
+      "state": "complete",
+      "reason": "no_notices",
+      "codes": [],
+      "references": 0,
+      "pages": [
+        [
+          "bulletin",
+          1,
+          "complete"
+        ],
+        [
+          "calendar",
+          1,
+          "complete"
+        ]
+      ],
+      "observer": {
+        "calls": 0,
+        "received": 0,
+        "confirmed": 0
+      }
+    }
+  ]
+}

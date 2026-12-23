@@ -1,0 +1,18 @@
+# Local exercise state and personal settings
+.env
+.env.*
+.venv/
+.briefing-*/
+sample-run/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
