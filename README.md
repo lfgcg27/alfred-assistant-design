@@ -6,7 +6,7 @@ A learner asks for one hint. A buyer wants two quotes checked. A coordinator nee
 
 This portfolio edition explains a personal assistant built around Codex, local records and Python automation. **Briefing** is the part you can run here. It reviews fictional deadlines and handles a lost reply using Python and SQLite. The other three requests are illustrated walkthroughs. The examples use fictional data throughout.
 
-[Explore the architecture](docs/architecture.md) · [Read 14 design decisions](docs/decisions.md) · [Try the delivery exercise](examples/briefing/README.md)
+[Interactive demo](https://lfgcg27.github.io/en/#proyecto/alfred) · [Lost reply exercise](https://lfgcg27.github.io/en/#proyecto/alfred/aviso/lost-reply/E1) · [Explore the architecture](docs/architecture.md) · [Read 14 design decisions](docs/decisions.md) · [Try the delivery exercise](examples/briefing/README.md)
 
 Use fictional inputs only. A manual run stores a copy of the inputs and their local path in SQLite. Keep working folders and terminal logs private. The scenarios below use temporary storage.
 
